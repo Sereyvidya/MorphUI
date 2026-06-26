@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+dist/
+.ipynb_checkpoints/
+*.gguf
+morphui-qwen-lora/
+morphui-qwen-checkpoints/
